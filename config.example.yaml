@@ -1,0 +1,27 @@
+# Example Configuration File
+# Copy this to config.yaml and update with your settings
+
+api:
+  base_url: "https://api.example.com"
+  timeout: 30
+  retry_attempts: 3
+
+email:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  from_email: "your-email@gmail.com"
+  # Add your SMTP password to .env file as EMAIL_PASSWORD
+
+schedule:
+  data_fetch: "09:00"  # Daily at 9 AM
+  validation: "*/30"    # Every 30 minutes
+  backup: "18:00"       # Daily at 6 PM
+
+paths:
+  data_directory: "./data"
+  backup_directory: "./backups"
+  log_directory: "./logs"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
